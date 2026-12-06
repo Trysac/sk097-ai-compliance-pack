@@ -1,6 +1,8 @@
 ---
 name: ai-compliance-pack
 description: "Orchestrates AI compliance work: EU AI Act classification, DPIA, AI-BOM and system card, ISO 42001 evidence and team AI usage policy, from one shared system profile. Use before audits or enterprise sales."
+metadata:
+  version: "1.0.0"
 ---
 
 # AI compliance pack (lite orchestrator)
@@ -10,6 +12,14 @@ Not legal advice. Every report this skill helps produce must say so.
 ## When to use
 
 Use it when asked to prepare AI compliance for a system, answer a customer questionnaire, or run a review before an audit. Use it on your own systems only.
+
+## When NOT to use
+
+- Legal advice or a final determination: the pack collects evidence; counsel decides.
+- One framework only: call eu-ai-act-classification-dossier, dpia-privacy-by-design or iso42001-evidence-pack directly.
+- SOC 2 preparation: use soc2-evidence-map.
+- NIST AI RMF questionnaires: use nist-ai-rmf-control-map.
+- No system profile yet: the routes share one profile; write it first.
 
 ## Agent flow
 
