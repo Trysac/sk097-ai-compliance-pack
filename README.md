@@ -27,6 +27,15 @@ Separate total: USD 55. Bundle: USD 45.
 Copy `skill/ai-compliance-pack/` into your agent skills folder. The folder name must stay `ai-compliance-pack`.
 The script needs only a POSIX shell.
 
+This skill is only a router: it decides which reviews apply and in what order, and holds none of their rules.
+Install the skills it calls, each from its own repository:
+
+- [eu-ai-act-classification-dossier](https://github.com/Trysac/sk051-eu-ai-act-classification-dossier)
+- [dpia-privacy-by-design](https://github.com/Trysac/sk053-dpia-privacy-by-design)
+- [ai-bom-system-card](https://github.com/Trysac/sk056-ai-bom-system-card)
+- [iso42001-evidence-pack](https://github.com/Trysac/sk055-iso42001-evidence-pack)
+- [ai-usage-policy-provenance](https://github.com/Trysac/sk058-ai-usage-policy-provenance)
+
 ## Usage
 
 1. Copy `skill/ai-compliance-pack/templates/system-profile.md` and fill every field.
